@@ -1,7 +1,7 @@
 import HomePage from "./screen/home-screen";
 import Paginated from "./screen/paginated-screen";
 import Checkout from "./screen/chekout-screen";
-import { BrowserRouter as  Routes, Route, BrowserRouter } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 function App() {
   return (
