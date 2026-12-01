@@ -10,5 +10,5 @@ export default defineConfig({
     svgr(),
     babel({ presets: [reactCompilerPreset()] })
   ],
-  base: '/Cart-TCGcards-React/',
+  base: '/Cart-TCGcards-React/'
 })
